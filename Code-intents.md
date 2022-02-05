@@ -28,21 +28,21 @@ THIS IS ONLY THE BASICS OF THIS SYSTEM!!!
 
 Now if we wanted to add more then just one way of greeting our bot just do the following:
 
-"intents": [
-  {"tag": "greetings",
-  "patterns": ["Hi", "Hello!"],
-  "responses": ["Hello!", "Hi"]},
+> 1. 1. *"intents": [
+> 2. 2. * {"tag": "greetings",
+> 3. 3. *  "patterns": ["Hi", "Hello!"],
+> 4. 4. *  "responses": ["Hello!", "Hi"]},
 
 This is a very simple way of righting code, ofc you can add as many "patterns" or "responses" as you want,
 Now lets go ahead and add more intents not just "greetings",
 
-"intents": [
-  {"tag": "greetings",
-  "patterns": ["Hi", "Hello!"],
-  "responses": ["Hello!", "Hi"]},
-  {"tag": "age",
-  "patterns": ["How old are you?"],
-  "responses": ["I am about a week old"]},
+> 1. 1. *"intents": [
+> 2. 2. * {"tag": "greetings",
+> 3. 3. *  "patterns": ["Hi", "Hello!"],
+> 4. 4. *  "responses": ["Hello!", "Hi"]},
+> 5. 5. *  {"tag": "age",
+> 6. 6. *  "patterns": ["How old are you?"],
+> 7. 7. * "responses": ["I am about a week old"]},
 
 As you can see we added "age",
 You can do this with anything down to "names", "swearing", heck even the newest p--n website! (Take a joke bitch)
