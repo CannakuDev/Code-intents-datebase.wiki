@@ -11,10 +11,10 @@ What a Intents script is, is lines of code the read what "Discord.user" sends in
 
 Example:
 
-"intents": [
-  {"tag": "greetings",
-  "patterns": ["Hi"],
-  "responses": ["Hello!"]},
+> 1. 1. * "intents": [
+> 2. 2. *  {"tag": "greetings",
+> 3. 3. *  "patterns": ["Hi"],
+> 4. 4. *  "responses": ["Hello!"]},
 
 
 
