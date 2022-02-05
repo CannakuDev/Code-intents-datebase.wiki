@@ -1,0 +1,51 @@
+Welcome to my coding tutorial for python! We will learn in this guide:
+
+> 1. 1. * How to write a intents script! 
+
+
+
+Basics:
+
+
+What a Intents script is, is lines of code the read what "Discord.user" sends into "chat" in this case,
+
+Example:
+
+"intents": [
+  {"tag": "greetings",
+  "patterns": ["Hi"],
+  "responses": ["Hello!"]},
+
+
+
+patterns is what a user may or will say, Greetings the bot in this case:
+you would say "hi", the bot will then see it is a greeting in side of "greetings",
+and then will look at "responses", in this case for our response we have: "Hello!".
+The bot will then take our "Hello!" and reply to the user with that,
+
+REMEMBER:
+THIS IS ONLY THE BASICS OF THIS SYSTEM!!!
+
+Now if we wanted to add more then just one way of greeting our bot just do the following:
+
+"intents": [
+  {"tag": "greetings",
+  "patterns": ["Hi", "Hello!"],
+  "responses": ["Hello!", "Hi"]},
+
+This is a very simple way of righting code, ofc you can add as many "patterns" or "responses" as you want,
+Now lets go ahead and add more intents not just "greetings",
+
+"intents": [
+  {"tag": "greetings",
+  "patterns": ["Hi", "Hello!"],
+  "responses": ["Hello!", "Hi"]},
+  {"tag": "age",
+  "patterns": ["How old are you?"],
+  "responses": ["I am about a week old"]},
+
+As you can see we added "age",
+You can do this with anything down to "names", "swearing", heck even the newest p--n website! (Take a joke bitch)
+You can always add more.
+
+Well thats it for the basics! i hope you learned something cool! Have a great day!
