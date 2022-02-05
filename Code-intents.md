@@ -28,7 +28,7 @@ THIS IS ONLY THE BASICS OF THIS SYSTEM!!!
 
 Now if we wanted to add more then just one way of greeting our bot just do the following:
 
-> 1. 1. *"intents": [
+> 1. 1. * "intents": [
 > 2. 2. * {"tag": "greetings",
 > 3. 3. *  "patterns": ["Hi", "Hello!"],
 > 4. 4. *  "responses": ["Hello!", "Hi"]},
